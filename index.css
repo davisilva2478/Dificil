@@ -1,19 +1,11 @@
-h1{
-    color: blue;
-    background-color: yellow;
+#pr1 {
+
+color: purple; 
+
 }
 
-h2{
-    color: red;
-    background-color: gray;
-}
+#pr2 {
 
-h3{
-    color: yellow;
-    background-color: brown;
-}
+color: green; 
 
-p{
-    color: gray;
-    background-color: magenta;
 }
